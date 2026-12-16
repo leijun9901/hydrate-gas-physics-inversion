@@ -1,4 +1,4 @@
-# NGH-Seis core workflow
+# Hydrate–Gas Physics-Constrained Inversion: Core Workflow
 
 This repository presents the network architecture, supervised and physics-constrained loss functions, fixed-frame rock-physics response, and evaluation definitions used in our manuscript on hydrate and free-gas characterization from post-stack seismic data.
 
@@ -10,7 +10,12 @@ Install Python dependencies from `requirements.txt`, then run:
 
 ```bash
 python demo.py
+python verify_metrics.py
 ```
+
+For an executable browser-based walkthrough, open `workflow_demo.ipynb` in Google Colab using the badge below. The metric check uses a small hand-constructed example with known expected results.
+
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/leijun9901/hydrate-gas-physics-inversion/blob/main/workflow_demo.ipynb)
 
 The demo uses randomly initialized weights and artificial tensors. It only checks interface compatibility and finite outputs. It is not a scientific benchmark and cannot reproduce the article's numerical results.
 
