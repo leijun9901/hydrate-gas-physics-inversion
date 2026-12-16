@@ -21,7 +21,7 @@ The demo uses randomly initialized weights and artificial tensors. It only check
 
 ## Availability and scope
 
-The repository does not contain training or test datasets, trained model weights, the full dataset generator, experiment orchestration, or field seismic data. Full synthetic datasets, experimental configurations, and trained model weights are available from the corresponding author upon reasonable request, as stated in the manuscript. Third-party datasets remain subject to their providers' terms.
+The repository does not contain training or test datasets, trained model weights, the full dataset generator, experiment orchestration, or field seismic data. The full implementation, synthetic datasets, experimental configurations, and trained model weights are available from the corresponding author upon reasonable request, as stated in the manuscript. Third-party datasets remain subject to their providers' terms.
 
 The physics response uses the known synthetic brine background during training; that background is not presumed available at field inference. The implementation concerns conditional fixed-frame assumptions, not a universal rock-physics law.
 
